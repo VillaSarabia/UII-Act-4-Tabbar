@@ -6,10 +6,6 @@
 <img width="403" height="714" alt="image" src="https://github.com/user-attachments/assets/bf0960be-ec7e-44bd-b848-770ac19fddc4" />
 
 ##Prompt
-Si lo que necesitas es un prompt detallado y técnico para pedirle a una IA (como a mí o a otra herramienta de generación de código) que cree exactamente lo que buscas para tu proyecto de Flutter, aquí tienes el mejor redactado:
-
-📝 Prompt de Generación de Código (Flutter TabBar)
-"Actúa como un desarrollador experto en Flutter. Necesito generar el código para una aplicación de tienda de accesorios TCG organizada en una carpeta llamada mis_paginas_tab.
 
 El proyecto debe tener una navegación por TabBar inferior con 5 pestañas (Gral, Fundas, Dados, Tapetes, Álbumes), cada una con un icono de Material Design representativo en minúsculas (ej: inventory_2, style, casino, layers, menu_book).
 
